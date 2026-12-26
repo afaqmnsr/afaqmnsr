@@ -42,25 +42,25 @@ Looking for senior or staff fullstack, platform, or integration-heavy roles. Bas
 #### Libraries and tools I ship with
 
 **UI and UX**
-MUI v6 (DataGrid Pro, Date Pickers), Tailwind CSS, Material-UI, Bootstrap, NG Bootstrap, Framer Motion, Notistack, Tippy.js, Select2, Quill, Lucide, Font Awesome, Leaflet.
+MUI v6 (DataGrid Pro, Date Pickers), Tailwind CSS, Material-UI, Bootstrap, NG Bootstrap, MDB UI Kit, jQuery UI, Emotion, Framer Motion, Notistack, React Toastify, ngx-toastr, Tippy.js, Select2, Chosen, Tom Select, Flatpickr, Date Range Picker, react-colorful, Lightbox2, Quill, Lucide, Font Awesome, Bootstrap Icons, Leaflet, Google Maps.
 
 **Data fetching, routing, and state**
 TanStack Query, TanStack Router, React Router, RxJS.
 
 **Charts, tables, and 3D**
-Three.js (WebGL scenes), Recharts, ECharts, ApexCharts, Chart.js, AG Grid, Konva.
+Three.js (WebGL scenes), Recharts, ECharts, ApexCharts, Chart.js, AG Grid, DataTables, Konva.
 
 **Scheduling, lists, and interaction**
-react-virtuoso (virtualized rendering at 1000+ rows), @dnd-kit, react-beautiful-dnd, react-grid-layout, FullCalendar Premium (resource timeline), date-fns, dayjs, Moment.js, rrule, Fuse.js.
+react-virtuoso (virtualized rendering at 1000+ rows), @dnd-kit, react-beautiful-dnd, react-grid-layout, FullCalendar Premium (resource timeline), date-fns, dayjs, Moment.js, Moment Timezone, rrule, Fuse.js.
 
 **Documents, exports, and printing**
-Playwright (headless Chromium PDFs), Puppeteer, pdf-lib, pdfjs-dist, jsPDF, pdfmake, PDFKit, react-pdf, ExcelJS, xlsx, docx, docxtemplater, html-to-docx, mammoth, JSZip, html2canvas, sharp, bwip-js (barcodes), qrcode.react, heic2any, signature_pad.
+Playwright (headless Chromium PDFs), Puppeteer, pdf-lib, pdfjs-dist, jsPDF, jsPDF-AutoTable, pdfmake, PDFKit, html2pdf.js, react-pdf, react-to-print, unpdf, ExcelJS, xlsx, docx, docxtemplater, PizZip, html-to-docx, mammoth, JSZip, FileSaver.js, html2canvas, sharp, opentype.js, bwip-js (barcodes), qrcode.react, heic2any, signature_pad.
 
 **Hardware and cloud print**
 Zebra ZPL, Brother QL native raster, Brady i3300, Code-128 scanners, html5-qrcode (camera scanning), Printix (OAuth), PrintNode (label queue with idempotency keys).
 
 **Backend services**
-Express, Axios, node-cron, Pino and Winston (structured logs), Zod (validation), express-rate-limit, form-data, multer, dotenv, Socket.IO, web-push, Supabase (row-level security), Mongoose, SQLite, REST + SOAP + GraphQL clients.
+Express, cors, Axios, node-cron, Pino and Winston (structured logs), Zod (validation), express-validator, express-rate-limit, form-data, multer, dotenv, Socket.IO, web-push, Supabase (row-level security), Mongoose, SQLite, REST + SOAP + GraphQL clients.
 
 **Integrations and auth**
 Tripletex (session tokens, webhooks), 24SevenOffice/Finago (OAuth2 + SOAP), Xledger (GraphQL token auth), iCore, WebTemp, OAuth2, JWT, webhook handlers with HMAC verification.
@@ -72,7 +72,7 @@ Vite, esbuild, SWC, TypeScript, Vitest, Node.js test runner, Playwright Test, Su
 Progressive Web Apps with service workers and offline support, Capacitor mobile apps, Chrome Manifest V3 and Firefox Web Extensions, Astro on Wix headless hosting, Azure App Service (including hardening against named-pipes loopback restrictions).
 
 **LLM and dev tooling**
-Claude Code, Cursor, Codex, Model Context Protocol, Mastra (agents), Amazon Bedrock, Ollama.
+Claude Code, Claude API, Cursor, Codex, Model Context Protocol, Mastra (agents), Amazon Bedrock, Ollama.
 
 **Data science (MSc projects)**
 PySpark, pandas, NumPy, scikit-learn, Matplotlib, Jupyter, MATLAB.
