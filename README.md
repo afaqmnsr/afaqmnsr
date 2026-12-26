@@ -33,40 +33,49 @@ Looking for senior or staff fullstack, platform, or integration-heavy roles. Bas
 
 **Languages and core frameworks**
 
-<a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=ts,js,react,angular,nodejs,express,python,go,java,html,css&perline=11" alt="TypeScript, JavaScript, React, Angular, Node.js, Express, Python, Go, Java, HTML5, CSS3"/></a>
+<a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=ts,js,react,angular,astro,jquery,threejs,nodejs,express,python,go,java,html,css,sass&perline=15" alt="TypeScript, JavaScript, React, Angular, Astro, jQuery, Three.js, Node.js, Express, Python, Go, Java, HTML5, CSS3, Sass"/></a>
 
 **Data, cloud, and DevOps**
 
-<a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=postgres,mongodb,azure,docker,git&perline=7" alt="PostgreSQL, MongoDB, Azure (incl. Azure DevOps), Docker, Git"/></a>
+<a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,azure,docker,git,githubactions&perline=7" alt="PostgreSQL, Supabase, MongoDB, Azure (incl. Azure DevOps), Docker, Git, GitHub Actions"/></a>
 
 #### Libraries and tools I ship with
 
 **UI and UX**
-MUI v6 (DataGrid Pro, Date Pickers), Tailwind CSS, Material-UI, Bootstrap, Framer Motion, Notistack, Tippy.js, Lucide, Font Awesome, Leaflet.
+MUI v6 (DataGrid Pro, Date Pickers), Tailwind CSS, Material-UI, Bootstrap, NG Bootstrap, Framer Motion, Notistack, Tippy.js, Select2, Quill, Lucide, Font Awesome, Leaflet.
+
+**Data fetching, routing, and state**
+TanStack Query, TanStack Router, React Router, RxJS.
+
+**Charts, tables, and 3D**
+Three.js (WebGL scenes), Recharts, ECharts, ApexCharts, Chart.js, AG Grid, Konva.
 
 **Scheduling, lists, and interaction**
-react-virtuoso (virtualized rendering at 1000+ rows), @dnd-kit, react-beautiful-dnd, FullCalendar Premium (resource timeline), date-fns, dayjs, rrule, Fuse.js.
+react-virtuoso (virtualized rendering at 1000+ rows), @dnd-kit, react-beautiful-dnd, react-grid-layout, FullCalendar Premium (resource timeline), date-fns, dayjs, Moment.js, rrule, Fuse.js.
 
 **Documents, exports, and printing**
-Playwright (headless Chromium PDFs), pdf-lib, pdfjs-dist, jsPDF, pdfmake, react-pdf, ExcelJS, xlsx, docx, html-to-docx, mammoth, html2canvas, bwip-js (barcodes), qrcode.react, heic2any.
+Playwright (headless Chromium PDFs), Puppeteer, pdf-lib, pdfjs-dist, jsPDF, pdfmake, PDFKit, react-pdf, ExcelJS, xlsx, docx, docxtemplater, html-to-docx, mammoth, JSZip, html2canvas, sharp, bwip-js (barcodes), qrcode.react, heic2any, signature_pad.
 
 **Hardware and cloud print**
-Zebra ZPL, Brother QL native raster, Brady i3300, Code-128 scanners, Printix (OAuth), PrintNode (label queue with idempotency keys).
+Zebra ZPL, Brother QL native raster, Brady i3300, Code-128 scanners, html5-qrcode (camera scanning), Printix (OAuth), PrintNode (label queue with idempotency keys).
 
 **Backend services**
-Express, Axios, node-cron, Pino and Winston (structured logs), Zod (validation), express-rate-limit, form-data, dotenv, REST + SOAP + GraphQL clients.
+Express, Axios, node-cron, Pino and Winston (structured logs), Zod (validation), express-rate-limit, form-data, multer, dotenv, Socket.IO, web-push, Supabase (row-level security), Mongoose, SQLite, REST + SOAP + GraphQL clients.
 
 **Integrations and auth**
-Tripletex (session tokens, webhooks), 24SevenOffice/Finago (OAuth2 + SOAP), Xledger (GraphQL token auth), iCore, OAuth2, JWT, webhook handlers with HMAC verification.
+Tripletex (session tokens, webhooks), 24SevenOffice/Finago (OAuth2 + SOAP), Xledger (GraphQL token auth), iCore, WebTemp, OAuth2, JWT, webhook handlers with HMAC verification.
 
 **Build, test, and packaging**
-Vite, esbuild, SWC, TypeScript, Vitest, Testing Library, Storybook 8, ESLint, Conventional Commits. Published an in-house React/Vue/Svelte/Web Component calendar library to a private Azure Artifacts npm registry.
+Vite, esbuild, SWC, TypeScript, Vitest, Node.js test runner, Playwright Test, Supertest, Testing Library, Storybook 8, ESLint, Azure Pipelines, GitHub Actions, Conventional Commits. Published an in-house React/Vue/Svelte/Web Component calendar library to a private Azure Artifacts npm registry.
 
 **Platforms**
-Progressive Web Apps with service workers and offline support, Chrome Manifest V3 and Firefox Web Extensions, Azure App Service (including hardening against named-pipes loopback restrictions).
+Progressive Web Apps with service workers and offline support, Capacitor mobile apps, Chrome Manifest V3 and Firefox Web Extensions, Astro on Wix headless hosting, Azure App Service (including hardening against named-pipes loopback restrictions).
 
 **LLM and dev tooling**
-Claude Code, Cursor, Codex, Model Context Protocol.
+Claude Code, Cursor, Codex, Model Context Protocol, Mastra (agents), Amazon Bedrock, Ollama.
+
+**Data science (MSc projects)**
+PySpark, pandas, NumPy, scikit-learn, Matplotlib, Jupyter, MATLAB.
 
 ---
 
